@@ -1,0 +1,25 @@
+
+# Node
+node_modules/
+
+# Builds
+dist/
+build/
+
+# Env
+.env
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Frontend específico
+cv-frontend/node_modules/
+cv-frontend/dist/
+
+# Backend específico
+cv-backend/node_modules/
+cv-backend/dist/
